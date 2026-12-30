@@ -5,21 +5,6 @@
 
 <h3 align="center">Currently in my learning phase.</h3>
 
-<p align="center">
-  Building small projects, breaking them, fixing them,<br/>
-  and pretending I knew what I was doing.
-</p>
-
-<p align="center">
-  <i>"If you found a bug in my code, congratulations,<br/>
-  you found the feature I was working on."</i>
-</p>
-
-<p align="center">
-  If my project runs on your machine, please don't tell me how.<br/>
-  I want to enjoy this moment.
-</p>
-
 <h3 align="center">Thanks for visiting!</h3>
 
 <p align="center">
